@@ -4,7 +4,7 @@
 
 ---
 
-## 📦 技能目錄總覽（共 24 個 Global Skills）
+## 📦 技能目錄總覽（共 25 個 Global Skills）
 
 ### 1. 軟體工程與逆向分析 (Engineering & Reverse Engineering)
 - **`reverse-engineer-anything`** / **`Reverse-Engineer-Anythong`**：跨平台逆向工程利器（REA），支援原生二進位 (PE/ELF/Mach-O)、Electron/ASAR、行動端 APK/IPA、韌體二進位 (Binwalk/Unblob) 與協議逆向還原。
@@ -38,6 +38,7 @@
 - **`project-report-doctomd`**：研究專案各類報告（Word / PDF / PPT）轉 Markdown 結構化文件與圖表擷取。
 - **`officecli`**：微軟 Office 文件（Word、Excel、PowerPoint）檢視、排版檢查與批次編輯工具。
 - **`twse-mops-fetcher`**：台灣公開資訊觀測站 (TWSE MOPS) 財報下載、表格解析與分析工具。
+- **`mac-ipad-headless-display`**：無螢幕（Headless）Mac 搭配 BetterDisplay 與多台 iPad Sidecar 遠端顯示輸出部署指南，內含防休眠檢查、HDMI 互斥關聯設定與自動生成簽署 Apple 捷徑腳本。
 
 ---
 
