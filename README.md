@@ -35,7 +35,7 @@
 - **`rtk`**：Windows Shell 萬用 Token 最佳化代理 CLI。
 
 ### 6. 商業與生產力工具 (Productivity & Financial Tools)
-- **`my-report-slides-assistant`**：報告（`.docx` + `.pdf`）、簡報（`.pptx`）與高解析圖表（`.png`）專屬工作流，支援三軌入口（新建／半成品補強／指定頁面局部精修與動畫轉譯）、台灣繁中去 AI 味返工、視覺讀圖自檢與經驗量化回寫進化。
+- **`my-report-slides-assistant`**：報告（`.docx` + `.pdf`）、簡報（`.pptx`）與高解析圖表（`.png`）專屬工作流，支援三軌入口（新建／半成品補強／指定頁面局部精修與動畫轉譯）、投影片 HTML 階段討論軌道、行動裝置預覽、台灣繁中去 AI 味返工、省 Token 局部視覺自檢與經驗量化回寫進化。
 - **`project-report-doctomd`**：研究專案各類報告（Word / PDF / PPT）轉 Markdown 結構化文件與圖表擷取。
 - **`officecli`**：微軟 Office 文件（Word、Excel、PowerPoint）檢視、排版檢查與批次編輯工具。
 - **`twse-mops-fetcher`**：台灣公開資訊觀測站 (TWSE MOPS) 財報下載、表格解析與分析工具。
