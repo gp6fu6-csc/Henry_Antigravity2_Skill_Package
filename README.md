@@ -4,14 +4,13 @@
 
 ---
 
-## 📦 技能目錄總覽（共 26 個 Global Skills）
+## 📦 技能目錄總覽（4 個獨立 Global Skills + 9 個 Global Plugins）
 
 ### 1. 軟體工程與逆向分析 (Engineering & Reverse Engineering)
-- **`reverse-engineer-anything`** / **`Reverse-Engineer-Anythong`**：跨平台逆向工程利器（REA），支援原生二進位 (PE/ELF/Mach-O)、Electron/ASAR、行動端 APK/IPA、韌體二進位 (Binwalk/Unblob) 與協議逆向還原。
+- **`reverse-engineer-anything`**：跨平台逆向工程利器（REA），支援原生二進位 (PE/ELF/Mach-O)、Electron/ASAR、行動端 APK/IPA、韌體二進位 (Binwalk/Unblob) 與協議逆向還原。
 - **`mattpocock-skill`**：Matt Pocock 軟體工程行為準則套件（`/grill-me`, `/to-spec`, `/to-tickets`, `/tdd`, `/code-review`, `/retro` 等 39 個子技能）。
 - **`codegraph`**：基於 Rust 內核 + Tree-sitter + SQLite (FTS5) 的 100% 地端語意程式碼圖譜與精確檢索引擎。
 - **`karpathy-guideline-12`**：Andrej Karpathy 擴展版 12 條 LLM 與 Coding Agent 研發行為準則。
-- **`karpathy-guideline`** / **`karpathy-guidelines`**：Andrej Karpathy 4 項核心編碼準則（思考後再寫代碼、簡潔優先、外科手術式修改、目標驅動執行）。
 - **`github-workflow`**：Windows 本地 Git 與 GitHub 操作最佳實踐與憑證繼承。
 - **`frontend-design`**：專業級前端 UI/UX 設計標準（Tailwind CSS / shadcn/ui），避免千篇一律的 AI 美學。
 
@@ -22,7 +21,7 @@
 - **`karpathy-autoresearch`**：Andrej Karpathy 自主 LLM 訓練研究框架（固定 5 分鐘時間預算、Muon 優化器、`val_bpb` 閉環評估）。
 - **`academic-research-pipeline`**：進階多角色（教授、專利工程師、領域審稿員）學術與專利研究流水線。
 - **`generic-research-workflow`**：自動文獻檢索、專利交叉比對與結構化研究報告生成。
-- **`notebooklm`**：Google NotebookLM API / MCP 連接、資料庫查詢與文獻摘要工具。
+- **`notebooklm-mcp`**：Google NotebookLM MCP Server 連線、認證與 Windows 環境排錯指南。
 
 ### 4. 智慧代理與協同運算 (Swarm & Collaborative Compute)
 - **`ruflo-swarm-orchestrator`**：多智能體蜂群調度器，支援動態任務分解與併行子 Agent 協作。
