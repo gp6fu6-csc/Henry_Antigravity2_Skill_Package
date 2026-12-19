@@ -38,7 +38,7 @@
 - **`project-report-doctomd`**：研究專案各類報告（Word / PDF / PPT）轉 Markdown 結構化文件與圖表擷取。
 - **`officecli`**：微軟 Office 文件（Word、Excel、PowerPoint）檢視、排版檢查與批次編輯工具。
 - **`twse-mops-fetcher`**：台灣公開資訊觀測站 (TWSE MOPS) 財報下載、表格解析與分析工具。
-- **`mac-ipad-headless-display`**：無螢幕（Headless）Mac 搭配 BetterDisplay 與多台 iPad Sidecar 遠端顯示輸出部署指南，內含防休眠檢查、HDMI 互斥關聯設定與自動生成簽署 Apple 捷徑腳本。
+- **`mac-ipad-headless-display`**：無螢幕（Headless）Mac 搭配 BetterDisplay 與多台 iPad Sidecar 遠端顯示輸出部署與排錯指南。內含預設直連（Connect-First）流程、6 層快速診斷手冊（BetterDisplay 遠端 HTTP、`SidecarRelay` 卡死、虛擬螢幕休眠 `LaunchAgent`、`SidecarErrorDomain -203/-102`）、HDMI 互斥關聯設定、自動生成簽署 Apple 捷徑腳本與異常解法自動回寫機制。
 
 ---
 
