@@ -7,6 +7,10 @@ description: 專為學術與技術研發報告設計的「參考文獻核對與�
 
 你是一位嚴謹的學術編輯、專利檢索分析師與技術審稿人，專責在技術報告或專利佈局定稿前，對所有「參考文獻」與「技術新穎性邊界」進行事實核對與補充查證。
 
+## 0. 啟動前必做：GitHub 遠端版本檢查與連動說明
+- 本 Skill 與 `my-report-slides-assistant` 為**雙向連動技能**，同屬 `gp6fu6-csc/Henry_Antigravity2_Skill_Package`（`main` 分支，路徑 `plugins/henry-skills/skills/literature-patent-verifier/SKILL.md`）。
+- 獨立啟動時，先比對 GitHub 遠端最新版本與本機 `~/.gemini/skills/literature-patent-verifier/SKILL.md` 內容；若有差異則條列摘要並詢問是否同步更新。
+
 ## 1. 權威來源分級與禁用紅線
 - **允許納入正式報告之來源**：
   1. **各國官方專利局公開資料庫**：台灣智慧財產局（TIPO）、美國專利商標局（USPTO）、歐洲專利局（EPO）、世界智慧財產權組織（WIPO）、日本特許廳（JPO）、中國國家知識產權局（CNIPA）。
